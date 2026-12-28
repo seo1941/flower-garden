@@ -17,8 +17,9 @@ Buy seeds, plant flowers, wait for them to grow, harvest them, and sell them for
 1. Create a new Roblox Studio place.
 2. Copy `GameManager.server.lua` into `ServerScriptService`.
 3. Copy `PlaceManager.client.lua` into `StarterPlayer > StarterPlayerScripts`.
-4. Press Play.
+4. Copy the `src/ReplicatedStorage/Shared` folder into `ReplicatedStorage`.
+5. Press Play.
 
 ## Status
 
-Initial project structure. Shared seed data and garden systems are being added in task branches.
+Initial project structure with shared seed data for 15 flowers.
